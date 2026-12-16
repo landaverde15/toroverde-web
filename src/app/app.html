@@ -1,0 +1,190 @@
+<header class="headerNav">
+  <div class="headerInner">
+    <a class="brand" href="#top" aria-label="Toro Verde — home">
+      <img class="brandBull" [src]="toroLogo" alt="" aria-hidden="true">
+      <span class="brandName">Toro&nbsp;<span class="brandVerde">Verde</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#build">What I build</a>
+      <a href="#care">Care plan</a>
+      <a href="#toro">Toro</a>
+      <a href="#about">About</a>
+      <a class="navContact" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= Hero ================= -->
+  <section class="hero">
+    <img class="heroBull" [src]="toroLogo" alt="" aria-hidden="true">
+    <div class="wrap heroWrap">
+      <p class="eyebrow">Toro Verde &middot; Software company</p>
+      <h1>Software for businesses that run on <span class="mint">real work</span>.</h1>
+      <p class="heroSub">
+        I'm Erik Landaverde. I build websites, application portals, and the internal
+        tools companies actually run their day on — then I take care of them, so you
+        never have to think about them again.
+      </p>
+      <div class="heroCtas">
+        <a class="btnMint" href="mailto:erik@toroverde.dev">Start a project</a>
+        <a class="btnGhost" href="#build">See what I build</a>
+      </div>
+      <p class="heroNote">Trucks, crews, shops, word of mouth — if your business runs on people showing up and getting it done, you're who I build for.</p>
+    </div>
+    <svg class="hills" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+      <path class="hillBack" d="M0 120 C180 60 320 150 520 105 C720 60 860 140 1060 95 C1220 60 1340 105 1440 80 L1440 220 L0 220 Z"/>
+      <path class="hillMid" d="M0 165 C200 110 380 185 600 145 C820 105 980 180 1180 140 C1300 117 1380 140 1440 125 L1440 220 L0 220 Z"/>
+      <path class="hillFront" d="M0 200 C240 160 460 212 720 185 C980 158 1200 208 1440 178 L1440 220 L0 220 Z"/>
+    </svg>
+  </section>
+
+  <!-- ================= What I build ================= -->
+  <section class="section" id="build">
+    <div class="wrap">
+      <h2 class="title">What I build</h2>
+      <p class="sectionIntro">Three things, done properly. No bloated packages, no features you'll never open.</p>
+      <div class="cards">
+        <article class="card">
+          <svg class="cardIcon" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="5" y="8" width="38" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="3"/>
+            <line x1="5" y1="17" x2="43" y2="17" stroke="currentColor" stroke-width="3"/>
+            <circle cx="11" cy="12.5" r="1.8" fill="currentColor"/>
+            <circle cx="17.5" cy="12.5" r="1.8" fill="currentColor"/>
+            <path d="M12 32 L20 25 L26 29 L36 21" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h3>Company websites</h3>
+          <p>A front door that makes your business look like what it already is. Services, photos of the work, and a careers page where drivers and crew can apply and upload their documents right from their phone.</p>
+        </article>
+        <article class="card">
+          <svg class="cardIcon" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="10" y="20" width="28" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="3"/>
+            <path d="M16 20 v-5 a8 8 0 0 1 16 0 v5" fill="none" stroke="currentColor" stroke-width="3"/>
+            <circle cx="24" cy="29" r="3" fill="currentColor"/>
+            <line x1="24" y1="31" x2="24" y2="35" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <h3>Application portals</h3>
+          <p>People apply online and upload their documents. You review everything in one private place, from your phone or your desk. No more paper packets, no more documents floating around in text threads. Only you see them.</p>
+        </article>
+        <article class="card">
+          <svg class="cardIcon" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="7" y="9" width="34" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="3"/>
+            <line x1="7" y1="18" x2="41" y2="18" stroke="currentColor" stroke-width="3"/>
+            <line x1="15" y1="5" x2="15" y2="13" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="33" y1="5" x2="33" y2="13" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="16" cy="26" r="2.4" fill="currentColor"/>
+            <circle cx="24" cy="26" r="2.4" fill="currentColor"/>
+            <circle cx="32" cy="26" r="2.4" fill="currentColor"/>
+            <circle cx="16" cy="34" r="2.4" fill="currentColor"/>
+            <circle cx="24" cy="34" r="2.4" fill="currentColor"/>
+          </svg>
+          <h3>Dispatch &amp; daily tools</h3>
+          <p>The daily plan — who drives what tomorrow, who's on which crew — in one screen instead of group texts and whiteboards. Planned tonight, clear at 5 a.m. when it matters.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Care plan ================= -->
+  <section class="care" id="care">
+    <div class="wrap">
+      <p class="eyebrow">Monthly care plan</p>
+      <h2 class="careHeadline">You never think about this again.</h2>
+      <p class="careIntro">
+        Launch day is the easy part. The care plan is everything after: the checking,
+        the backups, the updates, the little fixes. Handled every month, quietly,
+        before small problems turn into a bad morning.
+      </p>
+      <div class="careGrid">
+        <div class="careItem">
+          <h3>Morning checks</h3>
+          <p>I check your systems before your day starts. If something's wrong, I know before you do.</p>
+        </div>
+        <div class="careItem">
+          <h3>Nightly backups</h3>
+          <p>Your records and documents backed up every night, stored safely, and checked — so they can actually be restored if they're ever needed.</p>
+        </div>
+        <div class="careItem">
+          <h3>Security updates</h3>
+          <p>Kept current so your people's documents stay private and your site never goes dark over something small.</p>
+        </div>
+        <div class="careItem">
+          <h3>Small changes included</h3>
+          <p>New photo, new service, new phone number — just text me. It gets done, no ticket queue, no invoice for every little thing.</p>
+        </div>
+      </div>
+      <p class="careClose">One person to call. <span class="mint">Me.</span></p>
+    </div>
+  </section>
+
+  <!-- ================= Proof: Toro ================= -->
+  <section class="section" id="toro">
+    <div class="wrap proof">
+      <div class="phoneFrame">
+        <img [src]="toroScreenshot" alt="Toro training app — today's plate, macros, and coaching summary">
+      </div>
+      <div class="proofCopy">
+        <h2 class="title">Proof, not promises</h2>
+        <h3 class="proofName">Toro — Your training partner</h3>
+        <p>
+          My own app, live on the App Store. Snap a photo of your plate and Toro works
+          out the macros. It reads your health data, tracks your personal records, and
+          writes you a coaching summary every day.
+        </p>
+        <p>
+          I built it, I ship it, I maintain it — the same way I'd build for you.
+          When you hire Toro Verde, you're not buying a pitch. You're hiring the
+          person who already keeps a real product running.
+        </p>
+        <a class="btnGhost" href="https://apps.apple.com/us/app/toro-your-training-partner/id6813328292" target="_blank" rel="noopener">See Toro on the App Store</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= About ================= -->
+  <section class="section about" id="about">
+    <div class="wrap narrow">
+      <h2 class="title">About</h2>
+      <p>
+        I'm Erik Landaverde, a software engineer with 7+ years building software —
+        enterprise systems by day, Toro Verde for the businesses I actually want
+        to serve. I'm from El Salvador and grew up in Los Angeles.
+      </p>
+      <p>
+        <em>Toro</em> means bull — a staple back home, strong and steady.
+        <em>Verde</em> is green, for the countryside I'm building toward.
+        When I'm not coding, I'm training jiu jitsu or chasing my two kids.
+      </p>
+      <p>
+        Toro Verde is my company. When you hire it, you get me — not a ticket queue,
+        not a handoff to someone you've never met.
+      </p>
+      <p class="hecho">Hecho con orgullo.</p>
+    </div>
+  </section>
+
+  <!-- ================= Contact ================= -->
+  <section class="contact" id="contact">
+    <div class="wrap narrow">
+      <img class="contactBull" [src]="toroLogo" alt="" aria-hidden="true">
+      <h2>Tell me what your business needs.</h2>
+      <p>
+        If I can build it, I'll tell you exactly what it costs and how long it takes.
+        If I can't, I'll tell you that too.
+      </p>
+      <a class="btnMint btnBig" href="mailto:erik@toroverde.dev">erik@toroverde.dev</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footerInner">
+    <span>&copy; {{ year }} Toro Verde</span>
+    <span class="footerDot">&middot;</span>
+    <span>Erik Daniel Landaverde, DBA Toro Verde</span>
+    <span class="footerDot">&middot;</span>
+    <span>toroverde.dev</span>
+  </div>
+</footer>
