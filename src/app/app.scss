@@ -294,6 +294,17 @@ $faint: #8c8c8c;
   color: $mint;
 }
 
+/* Credibility line under the cards. */
+.credLine {
+  color: $muted;
+  font-size: 1.08rem;
+  line-height: 1.65;
+  max-width: 820px;
+  margin: 40px 0 0;
+  border-left: 4px solid $verde;
+  padding-left: 20px;
+}
+
 /* ---------- Care plan ---------- */
 .care {
   background: $verde-deep;
