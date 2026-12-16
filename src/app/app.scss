@@ -253,15 +253,17 @@ $faint: #8c8c8c;
   fill: $verde-deep;
 }
 
-/* ---------- What I build ---------- */
-/* Three cards in a row. On narrow screens they stack (see bottom). */
+/* ---------- What we build ---------- */
+/* Four cards, two per row. On narrow screens they stack (see bottom). */
 .cards {
   display: flex;
+  flex-wrap: wrap;
   gap: 22px;
 }
 
 .card {
-  flex: 1; /* all three cards the same width */
+  flex: 1 1 calc(50% - 11px); /* two cards per row, equal width */
+  box-sizing: border-box;
   background: $panel-soft;
   border: 1px solid rgba(255, 255, 255, 0.07);
   border-top: 4px solid $verde;
