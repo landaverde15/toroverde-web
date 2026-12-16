@@ -31,11 +31,11 @@ export class App {
       role: 'Owner and CTO',
       photo: erikPhoto,
       description:
-        'Erik founded Toro Verde after 7+ years designing secure, ' +
-        'large-scale cloud systems — identity, secrets, network ' +
-        'isolation — and now builds that same quality for small ' +
-        "businesses. When he's not coding, he's chasing after his two " +
-        'kids, training jiu jitsu, and trying new foods.'
+        'Erik has experience developing enterprise-scale software ' +
+        'in banking and the public sector. Now he\'s applying that ' +
+        'same knowledge for small businesses. When he\'s not coding, ' +
+        'he\'s chasing after his two kids, training jiu jitsu, and ' +
+        'trying new foods.'
     }
   ];
 }
