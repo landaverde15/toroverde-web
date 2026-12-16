@@ -432,6 +432,61 @@ $faint: #8c8c8c;
   font-weight: 800;
 }
 
+/* ---------- Meet the team ---------- */
+.team {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* One card per teamMembers entry; wraps into rows as the team grows. */
+.teamGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin: 30px 0 0;
+}
+
+.teamCard {
+  display: flex;
+  flex: 1 1 100%;
+  gap: 26px;
+  align-items: flex-start;
+  background: $panel;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 18px;
+  padding: 30px;
+}
+
+.teamPhoto {
+  width: 132px;
+  height: 132px;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid $mint;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.teamCopy h3 {
+  font-size: 1.45rem;
+  font-weight: 900;
+  margin: 4px 0 2px;
+}
+
+.teamCopy p {
+  color: $muted;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.teamCopy .teamRole {
+  color: $mint;
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  margin: 0 0 12px;
+}
+
 .hecho {
   color: $mint !important;
   font-weight: 900;
@@ -534,6 +589,12 @@ $faint: #8c8c8c;
 
   .careItem {
     flex-basis: 100%; /* one per row on phones */
+  }
+
+  .teamCard {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
 
   .heroCtas .btnMint,
