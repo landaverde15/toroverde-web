@@ -296,6 +296,20 @@ $faint: #8c8c8c;
   color: $mint;
 }
 
+/* Small proof link under a card's copy (e.g. open-source work). */
+.cardProof {
+  display: inline-block;
+  margin-top: 16px;
+  color: $mint;
+  font-weight: 700;
+  font-size: 0.98rem;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
 /* Credibility line under the cards. */
 .credLine {
   color: $muted;
